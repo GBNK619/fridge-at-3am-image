@@ -35,3 +35,7 @@ inner side shading and a warm bulb glow so the interior reads as lit space
 against the dark room. The drawing is deterministic (seeded droplets), the
 PNG encoder is hand-written with node:zlib, and the program validates its
 own output: 1024x1024, PNG signature, under the 1 MiB cap.
+
+## Validation
+
+Ran main.ts twice; entry.png byte-identical, 1024x1024, 90579 bytes, under the 1 MiB cap. Director viewed the render: milk guard with flashlight, clock at 3:00, guilty cake missing a slice, ketchup addressing the leftovers.
